@@ -377,6 +377,15 @@ form.prenota-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 22px}
   background: var(--ivory);
 }
 
+/* NASCONDE L'AREA DELLE NOTIZIE QUANDO È VUOTA */
+.news-list:empty {
+  display: none;
+}
+
+.news-list:not(:empty) {
+  display: grid;
+}
+
 .news-head {
   max-width: 650px;
   margin: 0 auto 48px;
