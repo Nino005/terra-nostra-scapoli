@@ -24,7 +24,24 @@
 <a data-i18n="k7" href="#contatti">Contatti</a>
 </nav>
 <div class="nav-right">
-<div aria-label="Lingua / Language / Langue" class="lang" role="group"><button data-lang="it" type="button">IT</button><button data-lang="en" type="button">EN</button><button data-lang="fr" type="button">FR</button></div>
+<div class="lang">
+  <button class="lang-toggle" type="button"
+          aria-label="Seleziona lingua"
+          aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="21" height="21"
+         fill="none" stroke="currentColor"
+         stroke-width="1.5" stroke-linecap="round">
+      <circle cx="12" cy="12" r="9.5"/>
+      <path d="M2.5 12h19M12 2.5c2.5 2.7 3.5 5.9 3.5 9.5s-1 6.8-3.5 9.5c-2.5-2.7-3.5-5.9-3.5-9.5s1-6.8 3.5-9.5z"/>
+    </svg>
+  </button>
+
+  <div class="lang-menu">
+    <button type="button" data-lang="it">Italiano</button>
+    <button type="button" data-lang="en">English</button>
+    <button type="button" data-lang="fr">Français</button>
+  </div>
+</div>
 <a class="book" data-i18n="k8" href="#prenotazione">Prenota</a>
 </div>
 <button aria-expanded="false" aria-label="Apri la navigazione" class="nav-toggle"><span></span><span></span><span></span></button>
