@@ -261,11 +261,42 @@ h2.title{font:clamp(38px,4.6vw,60px) var(--display);letter-spacing:.02em;margin:
 @media(max-width:820px){.recensioni-grid{grid-template-columns:1fr}}
 
 /* Zampogna */
+/* Fotografia della zampogna */
+.zampogna-photo {
+  width: 100%;
+  max-width: 760px;
+  margin: 45px auto 30px;
+  overflow: hidden;
+}
+
+.zampogna-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.zampogna-photo:hover img {
+  transform: scale(1.025);
+}
+
+@media(max-width:600px) {
+  .zampogna-photo {
+    margin: 32px auto 25px;
+  }
+
+  .zampogna-photo img {
+    aspect-ratio: 4 / 3;
+  }
+}
 .zampogna{background:var(--beige);text-align:center}
 .zampogna-in{max-width:620px;margin:0 auto}
 .zampogna-in .eyebrow{text-align:center}
 .zampogna-in p{color:var(--ink-muted);font-size:15.5px;margin:0 0 18px}
 .zampogna-in .btn{margin-top:18px}
+
 
 /* Eventi */
 .eventi{background:var(--pine);color:var(--cream-text);text-align:center;padding-bottom:90px}
