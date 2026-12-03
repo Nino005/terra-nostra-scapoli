@@ -367,3 +367,123 @@ form.prenota-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 22px}
   .footer-links{gap:16px;font-size:11.5px}
   .footer-top{flex-direction:column;gap:30px}
 }
+
+
+/* =====================================
+   NOTIZIE DAL RISTORANTE
+===================================== */
+
+.news-section {
+  background: var(--ivory);
+}
+
+.news-head {
+  max-width: 650px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.news-head .eyebrow,
+.news-head .title {
+  text-align: center;
+}
+
+.news-intro {
+  color: var(--ink-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 18px auto 0;
+}
+
+.news-list {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.news-card {
+  min-width: 0;
+  background: var(--beige);
+  padding: 28px 30px;
+  border: 1px solid rgba(200, 167, 101, 0.22);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(33, 31, 26, 0.07);
+}
+
+.news-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.news-meta time {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.news-tag {
+  display: inline-block;
+  font-size: 9px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  padding: 6px 9px;
+  border: 1px solid currentColor;
+}
+
+.news-tag-closure {
+  color: #956B50;
+}
+
+.news-tag-menu {
+  color: #8A754E;
+}
+
+.news-tag-service {
+  color: #687C70;
+}
+
+.news-card h3 {
+  font: 400 24px var(--editorial);
+  color: var(--ink);
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.news-card p {
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+/* VERSIONE MOBILE */
+
+@media (max-width: 650px) {
+  .news-list {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .news-card {
+    padding: 24px 22px;
+  }
+
+  .news-head {
+    margin-bottom: 34px;
+  }
+
+  .news-card h3 {
+    font-size: 22px;
+  }
+}
