@@ -179,9 +179,26 @@ h2.title{font:clamp(38px,4.6vw,60px) var(--display);letter-spacing:.02em;margin:
 
 
 /* MENU - marrone tabacco */
+
+/* MENU - marrone tabacco */
 .menu-section {
   background: #3A3028;
+  color: var(--cream-text);
+  text-align: center;
 }
+
+.menu-section .menu-head {
+  text-align: center;
+}
+
+.menu-section .menu-head .title {
+  color: var(--cream-text);
+}
+
+.menu-section .menu-head a {
+  display: inline-block;
+}
+
 
 
 
