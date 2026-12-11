@@ -174,32 +174,17 @@ h2.title{font:clamp(38px,4.6vw,60px) var(--display);letter-spacing:.02em;margin:
 .storia-copy p{color:var(--ink-muted);font-size:15.5px;max-width:440px;margin:0 0 18px}
 .storia-highlight{margin-top:30px;padding-top:28px;border-top:1px solid rgba(33,31,26,.14);font:italic 300 22px var(--editorial);color:var(--ink)}
 
-/* Menu */
-.menu-section{background:var(--pine);color:var(--cream-text)}
-.menu-head{max-width:600px;margin:0 auto 70px;text-align:center}
-.menu-head .eyebrow{margin-left:auto;margin-right:auto}
-.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px 90px;max-width:1180px;margin:0 auto}
-.menu-cat h3{font:26px var(--display);letter-spacing:.03em;margin:0 0 4px;color:var(--pine)}
-.menu-cat .hairline{margin-bottom:26px}
-.menu-item{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid rgba(33,31,26,.12)}
-.menu-item-text b{display:block;font-family:var(--editorial);font-size:18px;font-weight:600;font-style:italic;color:var(--ink)}
-.menu-item-text span{display:block;font-size:12.5px;color:var(--ink-muted);margin-top:5px;max-width:300px}
-.menu-item .price{font-size:13px;color:var(--ink-muted);white-space:nowrap;padding-top:2px}
-.menu-cta{text-align:center;margin-top:70px}
-.menu-cta .btn-line{border-color:rgba(33,31,26,.35);color:var(--ink)}
-.menu-cta .btn-line:hover{background:var(--anthracite);color:var(--cream-text);border-color:var(--anthracite)}
-.menu-note{font-size:11.5px;color:var(--ink-muted);margin-top:16px;font-style:italic}
 
-/* Pizze panel */
-.pizza-panel{max-width:1180px;margin:80px auto 0;background:var(--anthracite);color:var(--cream-text);padding:60px 6vw}
-.pizza-head{margin-bottom:40px}
-.pizza-head h3{font:34px var(--display);letter-spacing:.03em;margin:6px 0 0}
-.pizza-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 70px}
-.pizza-cols h4{font:italic 300 22px var(--editorial);color:var(--champagne);margin:0 0 18px}
-.pizza-cols p{display:flex;justify-content:space-between;gap:18px;margin:0;padding:12px 0;border-bottom:1px solid rgba(200,167,101,.16);font-size:13px}
-.pizza-cols p b{font-family:var(--sans);font-weight:500;color:var(--cream-text);white-space:nowrap}
-.pizza-cols p span{color:rgba(242,236,220,.55);text-align:right}
-@media(max-width:700px){.pizza-cols{grid-template-columns:1fr;gap:0}.pizza-cols div+div{margin-top:30px}.pizza-cols p{flex-direction:column;gap:4px}.pizza-cols p span{text-align:left}}
+/* MENU - stesso colore del territorio */
+
+.menu-section {
+
+  background: var(--pine) !important;
+
+  color: var(--cream-text);
+
+}
+
 
 /* Prenotazione — schermata telefono */
 .prenotazione-call{background:var(--pine);color:var(--cream-text);text-align:center;padding-top:90px;border-top:1px solid rgba(200,167,101,.14)}
@@ -369,6 +354,7 @@ form.prenota-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 22px}
   .footer-top{flex-direction:column;gap:30px}
 }
 
+
 /* =====================================
    NOTIZIE DAL RISTORANTE
 ===================================== */
@@ -415,7 +401,7 @@ form.prenota-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 22px}
 
 .news-card {
   min-width: 0;
-  background: var(--beige);
+  background: var(--ivory);
   padding: 28px 30px;
   border: 1px solid rgba(200, 167, 101, 0.22);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -475,6 +461,7 @@ form.prenota-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 22px}
   color: var(--ink-muted);
   margin: 0;
 }
+
 
 /* VERSIONE MOBILE */
 
