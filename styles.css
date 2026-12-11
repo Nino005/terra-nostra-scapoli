@@ -178,7 +178,7 @@ h2.title{font:clamp(38px,4.6vw,60px) var(--display);letter-spacing:.02em;margin:
 /* MENU - stesso colore del territorio */
 
 .menu-section {
-  background: var(--anthracite);
+  background: #3A3028;
   color: var(--cream-text);
 }
 
