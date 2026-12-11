@@ -182,6 +182,20 @@ h2.title{font:clamp(38px,4.6vw,60px) var(--display);letter-spacing:.02em;margin:
   color: var(--cream-text);
 }
 
+.menu-section .menu-head {
+  text-align: center;
+}
+
+.menu-section .eyebrow,
+.menu-section .title {
+  text-align: center;
+}
+
+.menu-section .menu-cta {
+  margin-left: auto;
+  margin-right: auto;
+}
+
 
 /* Prenotazione — schermata telefono */
 .prenotazione-call{background:var(--pine);color:var(--cream-text);text-align:center;padding-top:90px;border-top:1px solid rgba(200,167,101,.14)}
