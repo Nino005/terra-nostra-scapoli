@@ -180,7 +180,7 @@ function renderMenu(){
     categoryButtons(SCELTA,"festivo-")+
     '<div class="fisso"><h2>'+text.fixed+'</h2><ul>'+
     FISSO.map(function(n){return "<li><div><b>"+tr(n)+"</b></div></li>"}).join("")+
-    '</ul><div class="tot"><span>32€</span><small>'+text.perperson+'</small></div></div>'+
+    <!-- NOTA: qui modificare il prezzo del menù fisso -->'</ul><div class="tot"><span>40€</span><small>'+text.perperson+'</small></div></div>'+
     '<h2 style="margin-top:44px">'+text.choice+'</h2>'+
     blocks(SCELTA,"festivo-").replace(/<h2>/g,'<h2 style="font-size:23px;margin-top:26px">')+
     '<p class="nota">'+text.cover+'</p>';
