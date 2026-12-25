@@ -220,12 +220,7 @@ function isNationalHoliday(year,day){
   return days.indexOf(day)!==-1;
 }
 function updateMenuType(){
-  // DISABILITARE MENU A SCELTA SOLO PER OGGI
-var oggi = new Date().toLocaleDateString("en-CA", {
-  timeZone: "Europe/Rome"
-});
-
-var disabilitaSceltaOggi = oggi === "2026-12-25";
+  
   var parts=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",year:"numeric",month:"2-digit",day:"2-digit",weekday:"short",hour:"2-digit",hourCycle:"h23"}).formatToParts(new Date()),v={};
   parts.forEach(function(part){v[part.type]=part.value});
   var day=v.year+"-"+v.month+"-"+v.day, hour=Number(v.hour);
