@@ -169,7 +169,6 @@ var FISSO=[
 "Lasagne",
 "Fettuccine porcini e tartufo",
 "Arrosto misto con contorni",
-"Macedonia",
 "Dolce",
 "Caffè",
 "Bevande incluse"
@@ -522,11 +521,8 @@ return '<a href="#'+id+'">'+tr(s[0])+'</a>';
 }).join("")+'</nav>';
 }
 
-/* NOTA: PREZZO DEL MENU FISSO MODIFICABILE QUI */
-var PREZZO_MENU_FISSO="40€";
-
-/* NOTA: MENU A SCELTA DISABILITATO SOLO IL 25 DICEMBRE 2026 */
-var DATA_MENU_SENZA_SCELTA="2026-12-25";
+/* Prezzo del menu fisso */
+var PREZZO_MENU_FISSO="32€";
 
 function renderMenu(){
 
@@ -542,21 +538,8 @@ categoryButtons(CLASSICO,"cat-")+
 blocks(CLASSICO,"cat-")+
 '<p class="nota"><strong>'+text.cover+'</strong></p>';
 
-/* Data italiana */
-var oggiItalia=new Intl.DateTimeFormat("en-CA",{
-timeZone:"Europe/Rome",
-year:"numeric",
-month:"2-digit",
-day:"2-digit"
-}).format(new Date());
-
-/* Nasconde il menu a scelta solo nella data stabilita */
-var mostraScelta=oggiItalia!==DATA_MENU_SENZA_SCELTA;
-
 document.getElementById("festivo").innerHTML=
-
-(mostraScelta ? categoryButtons(SCELTA,"festivo-") : "")+
-
+categoryButtons(SCELTA,"festivo-")+
 '<div class="fisso"><h2>'+text.fixed+'</h2><ul>'+
 
 FISSO.map(function(n){
@@ -566,17 +549,12 @@ return "<li><div><b>"+tr(n)+"</b></div></li>";
 '</ul><div class="tot"><span>'+PREZZO_MENU_FISSO+
 '</span><small>'+text.perperson+'</small></div></div>'+
 
-(mostraScelta ?
 '<h2 style="margin-top:44px">'+text.choice+'</h2>'+
 blocks(SCELTA,"festivo-").replace(
-/< h2>/g,
-'<h2 style="font-size:23px;margin-top:26px">'
-).replace(
 /<h2>/g,
 '<h2 style="font-size:23px;margin-top:26px">'
 )+
-'<p class="nota">'+text.cover+'</p>'
-: '');
+'<p class="nota">'+text.cover+'</p>';
 
 document.querySelectorAll(".filtri a").forEach(function(a){
 a.addEventListener("click",function(e){
@@ -681,13 +659,22 @@ v[part.type]=part.value;
 
 var day=v.year+"-"+v.month+"-"+v.day;
 var hour=Number(v.hour);
+var minute=Number(v.minute);
 
+/* Eccezione speciale: 26 dicembre 2026, menu festivo solo fino alle 16:00 */
+var santoStefano2026=day==="2026-12-26";
+var holiday;
+
+if(santoStefano2026){
+holiday=hour<16;
+}else{
 var dec31=v.month==="12"&&v.day==="31"&&v.weekday!=="Sun"&&hour>=17;
 var jan1=v.month==="01"&&v.day==="01"&&hour<2;
 var regularHours=hour>=8&&hour<17;
 
-var holiday=dec31||jan1||
+holiday=dec31||jan1||
 (regularHours&&(isNationalHoliday(Number(v.year),day)||v.weekday==="Sun"));
+}
 
 document.getElementById("classico").hidden=holiday;
 document.getElementById("festivo").hidden=!holiday;
@@ -703,7 +690,7 @@ savedLanguage=localStorage.getItem("tn_menu_language")||"it";
 changeLanguage(savedLanguage);
 updateMenuType();
 
-setInterval(updateMenuType,60000);
+setInterval(updateMenuType,10000);
 
 </script>
 </body>
