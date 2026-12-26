@@ -178,6 +178,7 @@ var SCELTA=[
 ["Antipasti",[["Antipasto all’italiana","9€"]]],
 ["Primi",[
 ["Ravioli Scapolesi","9€"],
+["Lasagne alla bolognese","8€"],
 ["Fettuccine ai funghi porcini e salsa tartufata","9€"],
 ["Fettuccine al capriolo","9€"],
 ["Polenta rossa o bianca con salsiccia","9€"]]],
@@ -223,6 +224,7 @@ en:{
 "Torna alla home":"Back to home",
 "Antipasto":"Starter",
 "Lasagne":"Lasagne",
+"Lasagne alla bolognese":"Bolognese lasagne",
 "Fettuccine porcini e tartufo":"Fettuccine with porcini and truffle",
 "Arrosto misto con contorni":"Mixed roast with side dishes",
 "Macedonia":"Fruit salad",
@@ -344,6 +346,7 @@ fr:{
 "a persona":"par personne",
 "Antipasto":"Entrée",
 "Lasagne":"Lasagnes",
+"Lasagne alla bolognese":"Lasagnes à la bolognaise",
 "Fettuccine porcini e tartufo":"Fettuccine aux cèpes et à la truffe",
 "Arrosto misto con contorni":"Grillade mixte avec accompagnements",
 "Macedonia":"Salade de fruits",
@@ -522,7 +525,7 @@ return '<a href="#'+id+'">'+tr(s[0])+'</a>';
 }
 
 /* Prezzo del menu fisso */
-var PREZZO_MENU_FISSO="32€";
+var PREZZO_MENU_FISSO="35€";
 
 function renderMenu(){
 
@@ -659,9 +662,8 @@ v[part.type]=part.value;
 
 var day=v.year+"-"+v.month+"-"+v.day;
 var hour=Number(v.hour);
-var minute=Number(v.minute);
 
-/* Eccezione speciale: 26 dicembre 2026, menu festivo solo fino alle 16:00 */
+/* 26 dicembre 2026: menu festivo fino alle 16:00 */
 var santoStefano2026=day==="2026-12-26";
 var holiday;
 
