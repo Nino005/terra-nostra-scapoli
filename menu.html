@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -7,22 +6,12 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="description" content="Menù del ristorante Terra Nostra a Scapoli, Molise.">
 <title>Menù – Terra Nostra Scapoli</title>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Italiana&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
-:root{
---bg:#f6f1e4;
---ink:#211f1a;
---navy:#1e2a20;
---accent:#a77b2f;
---mute:#514c40;
---line:#b7a77f;
---serif:"Italiana",Georgia,serif;
---sans:"Jost",Arial,sans-serif
-}
+:root{--bg:#f6f1e4;--ink:#211f1a;--navy:#1e2a20;--accent:#a77b2f;--mute:#514c40;--line:#b7a77f;--serif:"Italiana",Georgia,serif;--sans:"Jost",Arial,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans)}
 .hero{position:relative;min-height:46vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 20px;color:#fff;background:#2f3b66 url("https://terranostrascapoli.it/caption%281%29.jpg") center/cover}
@@ -63,13 +52,7 @@ footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);font-si
 footer h3{margin:0 0 6px;font:500 22px var(--serif);letter-spacing:.12em;color:var(--navy);text-transform:uppercase}
 footer a{color:var(--navy)}
 footer .al{font-size:11.5px;margin-top:16px}
-footer a.home-link{color:var(--bg)}
-@media(max-width:420px){
-.hero{min-height:40vh}
-.hero h1{letter-spacing:.08em}
-li div{gap:8px}
-li b{font-size:14px}
-}
+@media(max-width:420px){.hero{min-height:40vh}.hero h1{letter-spacing:.08em}li div{gap:8px}li b{font-size:14px}}
 </style>
 </head>
 
@@ -98,8 +81,7 @@ li b{font-size:14px}
 <h3>Terra Nostra</h3>
 <p>Via Fonte La Villa 1, Scapoli (IS) · <a href="tel:+390865954135">0865 954135</a><br>
 Wi-Fi: TerraNostra · Password: TerraNostra</p>
-<p class="al"></p>
-<p><a class="home-link" href="allergeni.html?from=menu">Allergeni · Allergens · Allergènes</a></p>
+<p class="al" data-i18n="allergens">Gli alimenti e le bevande possono contenere ingredienti o coadiuvanti considerati allergeni (Reg. UE 1169/2011). Chiedi al personale l’elenco completo.</p>
 </footer>
 </main>
 
@@ -108,7 +90,11 @@ var CLASSICO=[
 ["Antipasti",[
 ["Antipasto all’italiana","9€","Prosciutto crudo, formaggi locali, salsiccia secca, bruschette miste e zuppe calde"],
 ["Bruschette miste","3€","Pane tostato con pomodori freschi, formaggio e salsa tartufata"],
-["Prosciutto crudo e melone","7€"],["Zuppa di fagioli","5€"],["Formaggi vari","5€"]]],
+["Prosciutto crudo e melone","7€"],
+["Zuppa di fagioli","5€"],
+["Formaggi vari","5€"]
+]],
+
 ["Primi",[
 ["Ravioloni alla scapolese","9€","Pasta fresca, passata di pomodoro, ripieno di patate, salsiccia, bieta e prosciutto crudo"],
 ["Fettuccine al cinghiale","9€","Pasta fresca, ragù ricco a base di cinghiale, passata di pomodoro e spezie"],
@@ -116,22 +102,28 @@ var CLASSICO=[
 ["Fettuccine al capriolo","9€","Pasta fresca, sugo bianco di capriolo con spezie"],
 ["Lasagne alla bolognese","8€","Pasta fresca con ragù di carne, besciamella, uova sode e parmigiano reggiano grattugiato"],
 ["Raviolini al tartufo","8€","Raviolini freschi ripieni di salsa tartufata"],
-["Pasta del giorno","8–10€"]]],
+["Pasta del giorno","8–10€"]
+]],
+
 ["Secondi",[
 ["Arrosto misto","13€","Bistecca di maiale, salsiccia arrosto e agnello"],
 ["Bistecca di vitello arrosto","13€","Bistecca di vitello cotta alla brace"],
 ["Bistecca di maiale arrosto","7€"],
-["Agnello arrosto","13€","Su ordinazione"],
+["Agnello arrosto","13€"],
 ["Salsiccia di maiale arrosto","7€"],
 ["Bistecca di vitello con rucola e porcini","15€","Bistecca di vitello cotta in padella con porcini su base di rucola"],
 ["Baccalà","15€","Su ordinazione"],
-["Carne di selvaggina","15–20€","Su ordinazione"]]],
+["Carne di selvaggina","15–20€","Su ordinazione"]
+]],
+
 ["Contorni",[
 ["Insalata verde-mista","3€"],
 ["Insalata di zucchine","3€"],
 ["Patatine fritte","3€"],
 ["Verdure grigliate","4€"],
-["Contorni vari","5€"]]],
+["Contorni vari","5€"]
+]],
+
 ["Pizze bianche",[
 ["Tartufo","7€","Mozzarella e salsa tartufata"],
 ["Porcini","7€","Mozzarella e porcini"],
@@ -144,7 +136,9 @@ var CLASSICO=[
 ["Quattro formaggi","7€","Mozzarella, gorgonzola, pecorino ed emmental"],
 ["Enrico","8€","Mozzarella, panna, salsa tartufata, porcini e tonno"],
 ["Caprese","6€","Focaccia con pomodoro fresco e bocconcini"],
-["Calzone","6€","Pomodoro, mozzarella, funghi champignon e prosciutto cotto"]]],
+["Calzone","6€","Pomodoro, mozzarella, funghi champignon e prosciutto cotto"]
+]],
+
 ["Pizze rosse",[
 ["Marinara","4€","Salsa di pomodoro e origano"],
 ["Margherita","5€","Salsa di pomodoro e mozzarella"],
@@ -156,17 +150,29 @@ var CLASSICO=[
 ["Boscaiola","7€","Salsa di pomodoro, mozzarella, salsiccia fresca e funghi champignon"],
 ["Melanzane e peperoni","7€","Salsa di pomodoro, mozzarella, melanzane e peperoni"],
 ["Diavola","6€","Salsa di pomodoro, mozzarella e salame piccante"],
-["Terra Nostra","8€","Salsa di pomodoro, mozzarella, gorgonzola, alici sott’olio e peperoncino"]]],
+["Terra Nostra","8€","Salsa di pomodoro, mozzarella, gorgonzola, alici sott’olio e peperoncino"]
+]],
+
 ["Dolci",[
-["Pan di Stelle","4€"],["Tiramisù","4€"],["Crostata","4€"],["Dolce del giorno","4€"]]],
+["Pan di Stelle","4€"],
+["Tiramisù","4€"],
+["Crostata","4€"],
+["Dolce del giorno","4€"]
+]],
+
 ["Bevande",[
-["Acqua","2€"],["Vino bianco · rosso","4€/L"],["Lattine","2,5€"],
-["Coca Cola 1L","4€"],["Birra Peroni 33","2€"],["Birra Peroni · Ichnusa · HB","3,5€"]]]
+["Acqua","2€"],
+["Vino bianco · rosso","4€/L"],
+["Lattine","2,5€"],
+["Coca Cola 1L","4€"],
+["Birra Peroni 33","2€"],
+["Birra Peroni · Ichnusa · HB","3,5€"]
+]]
 ];
 
 var FISSO=[
 "Antipasto",
-"Lasagne",
+"Ravioli Scapolesi",
 "Fettuccine porcini e tartufo",
 "Arrosto misto con contorni",
 "Dolce",
@@ -175,35 +181,48 @@ var FISSO=[
 ];
 
 var SCELTA=[
-["Antipasti",[["Antipasto all’italiana","9€"]]],
+["Antipasti",[
+["Antipasto all’italiana","9€"]
+]],
+
 ["Primi",[
 ["Ravioli Scapolesi","9€"],
 ["Lasagne alla bolognese","8€"],
+["Ravioli ricotta e noci","9€","A scelta con burro e salvia oppure con sugo"],
 ["Fettuccine ai funghi porcini e salsa tartufata","9€"],
 ["Fettuccine al capriolo","9€"],
-["Polenta rossa o bianca con salsiccia","9€"]]],
+["Polenta rossa o bianca con salsiccia","9€"]
+]],
+
 ["Secondi",[
 ["Arrosto misto","13€"],
 ["Salsiccia arrosto","8€"],
 ["Bistecca di maiale","8€"],
-["Bistecca di vitello","13€"]]],
+["Bistecca di vitello","13€"]
+]],
+
 ["Contorni",[
 ["Insalata verde e mista","3€"],
 ["Patatine fritte","3€"],
-["Insalata di zucchine","3€"]]],
+["Insalata di zucchine","3€"]
+]],
+
 ["Dolci e caffè",[
 ["Pan di Stelle","4€"],
 ["Crostata","4€"],
 ["Tiramisù","4€"],
 ["Frutta","5€"],
-["Caffè","1€"]]],
+["Caffè","1€"]
+]],
+
 ["Bevande",[
 ["Acqua","2€"],
 ["Vino bianco · rosso","4€/L"],
 ["Lattine","2,5€"],
 ["Coca Cola 1L","4€"],
 ["Birra Peroni 33","2€"],
-["Birra Peroni · Ichnusa · HB","3,5€"]]]
+["Birra Peroni · Ichnusa · HB","3,5€"]
+]]
 ];
 
 var T={
@@ -221,16 +240,9 @@ en:{
 "Menù fisso":"Set menu",
 "Menù a scelta":"À la carte menu",
 "a persona":"per person",
+"Coperto 2€":"Cover charge €2",
 "Torna alla home":"Back to home",
-"Antipasto":"Starter",
-"Lasagne":"Lasagne",
-"Lasagne alla bolognese":"Bolognese lasagne",
-"Fettuccine porcini e tartufo":"Fettuccine with porcini and truffle",
-"Arrosto misto con contorni":"Mixed roast with side dishes",
-"Macedonia":"Fruit salad",
-"Dolce":"Dessert",
-"Caffè":"Coffee",
-"Bevande incluse":"Drinks included",
+"È attivo il menù domenica e festivi.":"The Sunday and public holiday menu is available.",
 "Antipasto all’italiana":"Italian mixed starter",
 "Bruschette miste":"Mixed bruschetta",
 "Prosciutto crudo e melone":"Cured ham and melon",
@@ -292,9 +304,13 @@ en:{
 "Birra Peroni 33":"Peroni beer 33cl",
 "Birra Peroni · Ichnusa · HB":"Peroni · Ichnusa · HB beer",
 "Ravioli Scapolesi":"Scapoli-style ravioli",
+"Lasagne alla bolognese":"Bolognese lasagne",
+"Ravioli ricotta e noci":"Ricotta and walnut ravioli",
+"A scelta con burro e salvia oppure con sugo":"Choice of butter and sage or tomato sauce",
 "Polenta rossa o bianca con salsiccia":"Red or white polenta with sausage",
 "Frutta":"Fruit",
-"Su ordinazione":"On request",
+"Caffè":"Coffee",
+"Bevande incluse":"Drinks included",
 "allergens":"Food and drinks may contain ingredients or processing aids classified as allergens (EU Regulation 1169/2011). Please ask our staff for the complete list.",
 "Prosciutto crudo, formaggi locali, salsiccia secca, bruschette miste e zuppe calde":"Cured ham, local cheeses, dried sausage, mixed bruschetta and hot soups",
 "Pane tostato con pomodori freschi, formaggio e salsa tartufata":"Toasted bread with fresh tomatoes, cheese and truffle sauce",
@@ -344,15 +360,9 @@ fr:{
 "Menù fisso":"Menu fixe",
 "Menù a scelta":"Menu à la carte",
 "a persona":"par personne",
-"Antipasto":"Entrée",
-"Lasagne":"Lasagnes",
-"Lasagne alla bolognese":"Lasagnes à la bolognaise",
-"Fettuccine porcini e tartufo":"Fettuccine aux cèpes et à la truffe",
-"Arrosto misto con contorni":"Grillade mixte avec accompagnements",
-"Macedonia":"Salade de fruits",
-"Dolce":"Dessert",
-"Caffè":"Café",
-"Bevande incluse":"Boissons comprises",
+"Coperto 2€":"Frais de couvert 2€",
+"Torna alla home":"Retour à l’accueil",
+"È attivo il menù domenica e festivi.":"Le menu du dimanche et des jours fériés est proposé.",
 "Antipasto all’italiana":"Assortiment de charcuteries et fromages italiens",
 "Bruschette miste":"Bruschettas assorties",
 "Prosciutto crudo e melone":"Jambon cru et melon",
@@ -414,9 +424,13 @@ fr:{
 "Birra Peroni 33":"Bière Peroni 33cl",
 "Birra Peroni · Ichnusa · HB":"Bières Peroni · Ichnusa · HB",
 "Ravioli Scapolesi":"Raviolis de Scapoli",
+"Lasagne alla bolognese":"Lasagnes à la bolognaise",
+"Ravioli ricotta e noci":"Raviolis à la ricotta et aux noix",
+"A scelta con burro e salvia oppure con sugo":"Au choix avec beurre et sauge ou avec sauce tomate",
 "Polenta rossa o bianca con salsiccia":"Polenta rouge ou blanche avec saucisse",
 "Frutta":"Fruits",
-"Su ordinazione":"Sur commande",
+"Caffè":"Café",
+"Bevande incluse":"Boissons comprises",
 "allergens":"Les aliments et les boissons peuvent contenir des ingrédients ou auxiliaires considérés comme allergènes (Règlement UE 1169/2011). Veuillez demander la liste complète à notre personnel.",
 "Prosciutto crudo, formaggi locali, salsiccia secca, bruschette miste e zuppe calde":"Jambon cru, fromages locaux, saucisse sèche, bruschettas assorties et soupes chaudes",
 "Pane tostato con pomodori freschi, formaggio e salsa tartufata":"Pain grillé avec tomates fraîches, fromage et sauce à la truffe",
@@ -428,6 +442,7 @@ fr:{
 "Raviolini freschi ripieni di salsa tartufata":"Petits raviolis frais farcis à la sauce à la truffe",
 "Bistecca di maiale, salsiccia arrosto e agnello":"Steak de porc, saucisse grillée et agneau",
 "Bistecca di vitello cotta alla brace":"Steak de veau grillé au feu",
+"Su ordinazione":"Sur commande",
 "Mozzarella e salsa tartufata":"Mozzarella et sauce à la truffe",
 "Mozzarella e porcini":"Mozzarella et cèpes",
 "Mozzarella, panna e prosciutto cotto":"Mozzarella, crème et jambon cuit",
@@ -453,36 +468,9 @@ fr:{
 };
 
 var ui={
-it:{
-home:"← Torna alla home",
-menu:"Menù",
-holiday:"È attivo il menù domenica e festivi.",
-fixed:"Menù fisso",
-choice:"Menù a scelta",
-perperson:"a persona",
-cover:"Coperto 2€",
-allergens:"Gli alimenti e le bevande possono contenere ingredienti o coadiuvanti considerati allergeni (Reg. UE 1169/2011). Chiedi al personale l’elenco completo."
-},
-en:{
-home:"← Back to home",
-menu:"Menu",
-holiday:"The Sunday and public holiday menu is available.",
-fixed:"Set menu",
-choice:"À la carte menu",
-perperson:"per person",
-cover:"Cover charge €2",
-allergens:"Food and drinks may contain ingredients or processing aids classified as allergens (EU Regulation 1169/2011). Please ask our staff for the complete list."
-},
-fr:{
-home:"← Retour à l’accueil",
-menu:"Menu",
-holiday:"Le menu du dimanche et des jours fériés est proposé.",
-fixed:"Menu fixe",
-choice:"Menu à la carte",
-perperson:"par personne",
-cover:"Frais de couvert 2€",
-allergens:"Les aliments et les boissons peuvent contenir des ingrédients ou auxiliaires considérés comme allergènes (Règlement UE 1169/2011). Veuillez demander la liste complète à notre personnel."
-}
+it:{home:"← Torna alla home",menu:"Menù",holiday:"È attivo il menù domenica e festivi.",fixed:"Menù fisso",choice:"Menù a scelta",perperson:"a persona",cover:"Coperto 2€",allergens:"Gli alimenti e le bevande possono contenere ingredienti o coadiuvanti considerati allergeni (Reg. UE 1169/2011). Chiedi al personale l’elenco completo."},
+en:{home:"← Back to home",menu:"Menu",holiday:"The Sunday and public holiday menu is available.",fixed:"Set menu",choice:"À la carte menu",perperson:"per person",cover:"Cover charge €2",allergens:"Food and drinks may contain ingredients or processing aids classified as allergens (EU Regulation 1169/2011). Please ask our staff for the complete list."},
+fr:{home:"← Retour à l’accueil",menu:"Menu",holiday:"Le menu du dimanche et des jours fériés est proposé.",fixed:"Menu fixe",choice:"Menu à la carte",perperson:"par personne",cover:"Frais de couvert 2€",allergens:"Les aliments et les boissons peuvent contenir des ingrédients ou auxiliaires considérés comme allergènes (Règlement UE 1169/2011). Veuillez demander la liste complète à notre personnel."}
 };
 
 var currentLanguage="it";
@@ -491,18 +479,17 @@ function tr(value){
 return (T[currentLanguage]&&T[currentLanguage][value])||value;
 }
 
-function trDescription(value){return tr(value)}
+function trDescription(value){
+return tr(value);
+}
 
 function slug(s){
-return s.toLowerCase().normalize("NFD")
-.replace(/[\u0300-\u036f]/g,"")
-.replace(/[^a-z0-9]+/g,"-")
-.replace(/^-|-$/g,"");
+return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 }
 
 function listItems(items){
 return "<ul>"+items.map(function(x){
-return "<li><div><b>"+tr(x[0])+"</b><i>"+x[1]+"</i></div>"+
+return "<li><div><b>"+tr(x[0])+"</b>"+(x[1]?"<i>"+x[1]+"</i>":"")+"</div>"+
 (x[2]?"<p>"+trDescription(x[2])+"</p>":"")+
 "</li>";
 }).join("")+"</ul>";
@@ -511,24 +498,18 @@ return "<li><div><b>"+tr(x[0])+"</b><i>"+x[1]+"</i></div>"+
 function blocks(data,prefix){
 return data.map(function(s){
 var id=prefix+slug(s[0]);
-return '<div class="categoria" id="'+id+'"><h2>'+
-tr(s[0])+'</h2>'+listItems(s[1])+'</div>';
+return '<div class="categoria" id="'+id+'"><h2>'+tr(s[0])+'</h2>'+listItems(s[1])+'</div>';
 }).join("");
 }
 
 function categoryButtons(data,prefix){
-return '<nav class="filtri" aria-label="Menu categories">'+
-data.map(function(s){
+return '<nav class="filtri" aria-label="Menu categories">'+data.map(function(s){
 var id=prefix+slug(s[0]);
 return '<a href="#'+id+'">'+tr(s[0])+'</a>';
 }).join("")+'</nav>';
 }
 
-/* Prezzo del menu fisso */
-var PREZZO_MENU_FISSO="35€";
-
 function renderMenu(){
-
 var text=ui[currentLanguage];
 
 document.querySelector(".home-link").textContent=text.home;
@@ -544,19 +525,12 @@ blocks(CLASSICO,"cat-")+
 document.getElementById("festivo").innerHTML=
 categoryButtons(SCELTA,"festivo-")+
 '<div class="fisso"><h2>'+text.fixed+'</h2><ul>'+
-
 FISSO.map(function(n){
 return "<li><div><b>"+tr(n)+"</b></div></li>";
 }).join("")+
-
-'</ul><div class="tot"><span>'+PREZZO_MENU_FISSO+
-'</span><small>'+text.perperson+'</small></div></div>'+
-
+'</ul><div class="tot"><span>32€</span><small>'+text.perperson+'</small></div></div>'+
 '<h2 style="margin-top:44px">'+text.choice+'</h2>'+
-blocks(SCELTA,"festivo-").replace(
-/<h2>/g,
-'<h2 style="font-size:23px;margin-top:26px">'
-)+
+blocks(SCELTA,"festivo-").replace(/<h2>/g,'<h2 style="font-size:23px;margin-top:26px">')+
 '<p class="nota">'+text.cover+'</p>';
 
 document.querySelectorAll(".filtri a").forEach(function(a){
@@ -569,9 +543,7 @@ if(target)target.scrollIntoView({behavior:"smooth",block:"start"});
 }
 
 function changeLanguage(language){
-
 if(!T[language])language="it";
-
 currentLanguage=language;
 document.documentElement.lang=language;
 
@@ -595,35 +567,17 @@ changeLanguage(button.dataset.language);
 });
 
 function easterDate(year){
-var a=year%19,
-b=Math.floor(year/100),
-c=year%100,
-d=Math.floor(b/4),
-e=b%4,
-f=Math.floor((b+8)/25),
-g=Math.floor((b-f+1)/3),
-h=(19*a+b-d-g+15)%30,
-i=Math.floor(c/4),
-k=c%4,
-l=(32+2*e+2*i-h-k)%7,
-m=Math.floor((a+11*h+22*l)/451),
-month=Math.floor((h+l-7*m+114)/31),
-day=(h+l-7*m+114)%31+1;
-
+var a=year%19,b=Math.floor(year/100),c=year%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),month=Math.floor((h+l-7*m+114)/31),day=(h+l-7*m+114)%31+1;
 return new Date(Date.UTC(year,month-1,day));
 }
 
 function dateKey(date){
-return date.getUTCFullYear()+"-"+
-String(date.getUTCMonth()+1).padStart(2,"0")+"-"+
-String(date.getUTCDate()).padStart(2,"0");
+return date.getUTCFullYear()+"-"+String(date.getUTCMonth()+1).padStart(2,"0")+"-"+String(date.getUTCDate()).padStart(2,"0");
 }
 
 function isNationalHoliday(year,day){
-
 var easter=easterDate(year);
 var easterMonday=new Date(easter.getTime()+86400000);
-
 var days=[
 year+"-01-01",
 year+"-01-06",
@@ -638,12 +592,10 @@ year+"-12-26",
 dateKey(easter),
 dateKey(easterMonday)
 ];
-
 return days.indexOf(day)!==-1;
 }
 
 function updateMenuType(){
-
 var parts=new Intl.DateTimeFormat("en-GB",{
 timeZone:"Europe/Rome",
 year:"numeric",
@@ -655,7 +607,6 @@ hourCycle:"h23"
 }).formatToParts(new Date());
 
 var v={};
-
 parts.forEach(function(part){
 v[part.type]=part.value;
 });
@@ -663,20 +614,12 @@ v[part.type]=part.value;
 var day=v.year+"-"+v.month+"-"+v.day;
 var hour=Number(v.hour);
 
-/* 26 dicembre 2026: menu festivo fino alle 16:00 */
-var santoStefano2026=day==="2026-12-26";
-var holiday;
-
-if(santoStefano2026){
-holiday=hour<16;
-}else{
 var dec31=v.month==="12"&&v.day==="31"&&v.weekday!=="Sun"&&hour>=17;
 var jan1=v.month==="01"&&v.day==="01"&&hour<2;
 var regularHours=hour>=8&&hour<17;
 
-holiday=dec31||jan1||
+var holiday=dec31||jan1||
 (regularHours&&(isNationalHoliday(Number(v.year),day)||v.weekday==="Sun"));
-}
 
 document.getElementById("classico").hidden=holiday;
 document.getElementById("festivo").hidden=!holiday;
@@ -691,9 +634,7 @@ savedLanguage=localStorage.getItem("tn_menu_language")||"it";
 
 changeLanguage(savedLanguage);
 updateMenuType();
-
 setInterval(updateMenuType,10000);
-
 </script>
 </body>
 </html>
